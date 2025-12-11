@@ -72,23 +72,6 @@ This removes flicker completely.
 
 ---
 
-### 📸 Demo (Example Console Output)
-bash
-##############################
-#                            #
-#                            #
-#                            #
-#                            #
-#       oooO                 #
-#                            #
-#             F              #
-#                            #
-##############################
-Score = 3
-
-
----
-
 ### 📂 File Structure
 bash 
 .
